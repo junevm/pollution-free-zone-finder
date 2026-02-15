@@ -1,8 +1,6 @@
-
-
 <div align="center">
 
-<h1>Pollution-Free Zone Finder 🌱 </h1> 
+<h1>Pollution-Free Zone Finder 🌱 </h1>
 
   <p>This is a <a href="https://nextjs.org/" target="_blank">Next.js</a> project bootstrapped, added with <a href="https://nextui.org/" target="_blank"><b>NextUI</b></a>.</p>
   Pollution-Free Zone Finder 🌱, a small project built at the <strong>HackWithVertos</strong> hackathon hosted by Lovely Professional University.
@@ -29,7 +27,7 @@ Before getting started, ensure you have the following installed:
 1. Clone this repository to your local machine.
 
    ```bash
-   git clone https://github.com/a0v0/pollution-free-zone-finder.git
+   git clone https://github.com/junevm/pollution-free-zone-finder.git
    ```
 
 2. Navigate to the project directory.
